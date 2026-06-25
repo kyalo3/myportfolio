@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brian Kyalo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero" id="top">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#top">Brian Kyalo</a>
+        <div class="topbar-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero-content">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Building backend systems for sustainability, civic tech, and community impact.</h1>
+        <p class="lead">
+          Hi, I’m Brian Kyalo, a backend developer based in Nairobi. I build reliable APIs, practical products, and open-source work that supports real-world impact.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View Projects</a>
+          <a class="button secondary" href="#contact">Get In Touch</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Backend-focused, detail-driven, and comfortable across the full stack.</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <p>
+              I build dependable backend systems, API integrations, and admin tools that make products easier to operate and scale. I care about code structure, performance, and the small details that make software feel professional.
+            </p>
+          </article>
+
+          <div class="about-stats">
+            <article class="stat-card reveal">
+              <span class="stat-value">3+</span>
+              <span class="stat-label">Years coding projects</span>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-value">10+</span>
+              <span class="stat-label">Tools and stacks used</span>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-value">24/7</span>
+              <span class="stat-label">Curious about better systems</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="skills-card reveal">
+          <h3>Core Skills</h3>
+          <div class="skill-list">
+            <span>Node.js</span>
+            <span>Express</span>
+            <span>REST APIs</span>
+            <span>PostgreSQL</span>
+            <span>MongoDB</span>
+            <span>GitHub Actions</span>
+            <span>Docker</span>
+            <span>JavaScript</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <div id="featured-projects" class="project-grid"></div>
+      </section>
+
+      <section class="section repositories-section" id="repositories">
+        <div class="section-heading repository-heading">
+          <div>
+            <p class="eyebrow">Repository Gallery</p>
+            <h2>All Public Projects</h2>
+            <p class="section-summary" id="repo-summary"></p>
+          </div>
+
+          <label class="repo-search" for="repo-search">
+            <span>Search</span>
+            <input id="repo-search" type="search" placeholder="Filter by project name or tech" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="repo-filters" role="tablist" aria-label="Repository filters">
+          <button class="repo-filter is-active" type="button" data-filter="all">All</button>
+          <button class="repo-filter" type="button" data-filter="impact">Impact</button>
+          <button class="repo-filter" type="button" data-filter="backend">Backend</button>
+          <button class="repo-filter" type="button" data-filter="open-source">Open Source</button>
+          <button class="repo-filter" type="button" data-filter="foundations">Foundations</button>
+          <button class="repo-filter" type="button" data-filter="debugging">Debugging</button>
+        </div>
+
+        <div id="repo-grid" class="repo-grid"></div>
+      </section>
+      <section class="section contact-section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something useful.</h2>
+        </div>
+
+        <div class="contact-card reveal">
+          <p>
+            I’m available for freelance work, collaborations, and full-time opportunities.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:kyalokimeu55@gmail.com">kyalokimeu55@gmail.com</a>
+            <a href="https://www.linkedin.com/in/brian2kyalo" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/kyalo3" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; <span id="year"></span> Brian Kyalo. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
